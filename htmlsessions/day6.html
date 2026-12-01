@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/saveStudent" method="Post">
+        <div>
+        <label for="username">Enter Username</label>
+        <input id="username" type="text" maxlength="10"> 
+        </div>
+
+        <div>
+        <label for="password">Enter Password</label>
+        <input id="password" type="password" maxlength="10"> 
+        </div>
+
+        <div>
+        <label for="password">Sports Played</label>
+        <input type="checkbox" name="sports" value="cricket"/> CRICKET
+        <input type="checkbox" name="sports" value="football"/> FOOTBALL
+        <input type="checkbox" name="sports" value="tennis"/> TENNIS
+        </div>
+
+        <div>
+        <label for="password">Gender</label>
+        <input type="radio" name="gender" value="male" checked/> MALE
+        <input type="radio" name="gender" value="female"/> FEMALE
+        </div>
+
+        <div>
+        <label for="password">Nationality</label>
+        <select >
+            <option value="India">INDIA</option>
+            <option value="Aus">AUSTRALIA</option>
+            <option value="Eng">ENGLAND</option>
+        </select>
+
+        </div>
+
+
+        <div>
+        <label for="password">Shopping Cart</label>
+        <select multiple>
+            <option value="mobile">Mobile</option>
+            <option value="laptop">Laptop</option>
+            <option value="mixer">Mixer</option>
+        </select>
+        </div>
+
+        <div>
+        <label for="password">Address</label>
+        <textarea rows="5" cols="20">
+        </textarea>
+        </div>
+
+        <div>
+        <label for="password">Date Of Birth</label>
+        <input type="file" />
+        <input type="month" />
+        <input type="range" />
+        <input type="week">
+        </div>
+        
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="RESET">
+    </form>
+</body>
+</html>
