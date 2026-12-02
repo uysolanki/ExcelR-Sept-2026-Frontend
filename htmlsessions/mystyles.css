@@ -1,0 +1,27 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+button{
+        background-color: red;
+        color:yellow;
+        border: 2px solid black;
+        margin-right: 10px;
+        margin-bottom: 20px;
+       }
+
+p{
+    background-color: lightblue;
+    word-spacing: .05in;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+
+#para2{
+    background-color: lightpink;
+}
+
+.fsd{
+    font-family: 'Times New Roman', Times, serif;
+}
