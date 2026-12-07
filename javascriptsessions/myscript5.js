@@ -172,3 +172,25 @@ console.log(m)
 console.log(n)
 console.log(o)
 
+
+// const f=10;
+// f=11;
+// console.log(f)
+
+
+let g=10;
+g=11;
+console.log(g)
+
+let user={
+    name:"Alice",
+    password:"Alice123"
+}
+
+console.log(user.password)
+
+user.password="Alice777"
+console.log(user.password)
+
+user="Apple"
+
