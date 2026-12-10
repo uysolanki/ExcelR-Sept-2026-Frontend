@@ -2,6 +2,10 @@ let toggle=true
 function follow()
 {
     const subscribeButtonElement=document.getElementById("subsribe-btn");
+
+    const headingList=document.getElementsByTagName('h1')
+
+    const redClass=document.getElementsByClassName('red')
     toggle? ( ()=>{
     subscribeButtonElement.textContent="Subscribed"
     // subscribeButtonElement.style.backgroundColor="red"
