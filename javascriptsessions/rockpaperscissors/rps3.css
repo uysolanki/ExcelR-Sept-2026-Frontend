@@ -1,0 +1,28 @@
+ body{
+            background-color: black;
+        }
+        .moves-btn{
+            height: 200px;
+            width:  200px;
+            border-radius: 100px;
+            margin-right: 20px;
+        }
+
+        .moves-btn:hover{
+            cursor: pointer;
+        }
+
+        .moves-img{
+            height: 180px;
+            width:  180px;
+        }
+        p{
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+        }
+
+        .moves-img-sm{
+            height: 40px;
+            width:  40px;
+        }
