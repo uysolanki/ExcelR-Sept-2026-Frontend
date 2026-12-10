@@ -20,3 +20,22 @@ incrementButtonElement.addEventListener('click', ()=>{
     console.log(counter)
 })
 
+const intervalId=setInterval(      //executes single time after specified time interval
+display,1000
+)
+
+function display()
+{
+    console.log("Java Script Programming")
+}
+
+incrementButtonElement.addEventListener('click', ()=>{
+    clearInterval(intervalId)
+})
+
+
+setInterval(      //executes single time after specified time interval
+()=>{
+    console.log("Java + React")
+},1000
+)
