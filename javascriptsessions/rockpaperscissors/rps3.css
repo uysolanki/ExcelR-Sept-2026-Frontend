@@ -26,3 +26,13 @@
             height: 40px;
             width:  40px;
         }
+
+        .autoplay-btn{
+            background-color: red;
+            font-size: 36px;
+            padding: 10px;
+            font-weight: bolder;
+            margin-top: 20px;
+            border: none;
+            
+        }

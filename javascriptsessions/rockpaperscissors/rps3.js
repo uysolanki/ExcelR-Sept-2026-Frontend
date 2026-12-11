@@ -15,6 +15,7 @@ scissorsButtonElement.addEventListener('click',()=>playGame('Scissors'))
     let lost=0
     let tie=0
     
+    const score={won,lost,tie}
 function playGame(playerMove)
 {
     const computerMove=generateComputerMove()
@@ -56,17 +57,17 @@ function playGame(playerMove)
 
         switch(result)
         {
-            case "Lost": lost++; break;
-            case "Won": won++; break;
-            case "Tie": tie++; break;
+            case "Lost": score.lost++; break;
+            case "Won": score.won++; break;
+            case "Tie": score.tie++; break;
         }
 
        // movesParaElement.innerHTML=`Player Move : ${playerMove} | Computer Move :  ${computerMove} `
-        movesParaElement.innerHTML=`Player Move : <img class="moves-img-sm" src="../../images/${playerMove}-emoji.png"/> | Computer Move :  <img class="moves-img-sm" src="../../images/${computerMove}-emoji.png"/> `
+        movesParaElement.innerHTML=`Player Move : <img class="moves-img-sm" src="../../images/${playerMove.toLowerCase()}-emoji.png"/> | Computer Move :  <img class="moves-img-sm" src="../../images/${computerMove.toLowerCase()}-emoji.png"/> `
 
         resultsParaElement.innerHTML= `Result is ${result}`
 
-        scoresParaElement.innerHTML =`Scoreboard Wins ${won}  Tie ${tie}   Loss ${lost}`
+        scoresParaElement.innerHTML =`Scoreboard Wins ${score.won}  Tie ${score.tie}   Loss ${score.lost}`
 }
 
 
