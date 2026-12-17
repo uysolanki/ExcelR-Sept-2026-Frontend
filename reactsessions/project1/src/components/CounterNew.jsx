@@ -28,14 +28,14 @@ const CounterNew = () => {
         <>
             <button onClick={show}>Show Product</button>
 
-            <div class="card" style={{ 'width': '18rem' }}>
+            <div className="card" style={{ 'width': '18rem' }}>
                 <img src={product.productImage} class="card-img-top" alt="..." />
-                <div class="card-body">
-                    <h5 class="card-title">{product.productTitle}</h5>
-                    <p class="card-text">{product.productDescription}</p>
-                    <h5 class="card-title">{product.category}</h5>
-                    <h5 class="card-title">{product.productPrice}</h5>
-                    <a href="#" class="btn btn-primary">Add To Cart</a>
+                <div className="card-body">
+                    <h5 className="card-title">{product.productTitle}</h5>
+                    <p className="card-text">{product.productDescription}</p>
+                    <h5 className="card-title">{product.category}</h5>
+                    <h5 className="card-title">{product.productPrice}</h5>
+                    <a href="#" className="btn btn-primary">Add To Cart</a>
                 </div>
             </div>
         </>
