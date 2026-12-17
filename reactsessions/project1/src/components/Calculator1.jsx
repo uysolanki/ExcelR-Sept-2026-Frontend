@@ -29,10 +29,10 @@ const Calculator1 = () => {
     return (
    <>
     
-    <Button1 text="Incrementtt By 1" handleClick={increment}/>
-    <Button1 text="Decrementtt By 1" handleClick={decrement}/>
-    <Button1 text="Incrementtt By 2" handleClick={incrementBy2}/>
-    <Button1 text="Decrementtt By 2" handleClick={decrementBy2}/>
+    <Button1 text="Incrementtt By 1" handleClick={increment} mcolor="red"/>
+    <Button1 text="Decrementtt By 1" handleClick={decrement} mcolor="blue"/>
+    <Button1 text="Incrementtt By 2" handleClick={incrementBy2} mcolor="green"/>
+    <Button1 text="Decrementtt By 2" handleClick={decrementBy2} mcolor="yellow"/>
     
   
     <p>{counter}</p>
