@@ -7,8 +7,9 @@ import Filterbar from './Filterbar.jsx'
 const ShowProducts = () => {
 
     const [products, setProducts] = useState(prod)
+    const [buproducts, setBuproducts] = useState(prod)
 
-    const categories=products.map(
+    const categories=buproducts.map(
         (prod)=> prod.category
     )
 
@@ -20,9 +21,25 @@ const ShowProducts = () => {
 
     const allCategories=[...uniqueCategoreis,'All']
     console.log(allCategories)
+
+    function filterByCategory(userCategory)
+    {
+        if(userCategory!=='All')
+        {
+        const filteredProducts=buproducts.filter(
+            (prod)=>prod.category===userCategory
+        )
+        setProducts(filteredProducts)
+    }
+    else
+    {
+        setProducts(buproducts)
+    }
+
+    }
     return (
     <>
-        <Filterbar menus={allCategories}/>
+        <Filterbar menus={allCategories} handleClick={filterByCategory}/>
         <div className="products-page">
 
             <div className="products-header">
