@@ -2,12 +2,27 @@
 import React, { useState } from 'react'
 import prod from '../data/products.js'
 import './ShowProducts.css'
+import Filterbar from './Filterbar.jsx'
 
 const ShowProducts = () => {
 
     const [products, setProducts] = useState(prod)
 
+    const categories=products.map(
+        (prod)=> prod.category
+    )
+
+    console.log(categories)
+
+    const uniqueCategoreis=new Set(categories)
+
+    console.log(uniqueCategoreis)
+
+    const allCategories=[...uniqueCategoreis,'All']
+    console.log(allCategories)
     return (
+    <>
+        <Filterbar menus={allCategories}/>
         <div className="products-page">
 
             <div className="products-header">
@@ -65,6 +80,7 @@ const ShowProducts = () => {
             </div>
 
         </div>
+    </>
     )
 }
 

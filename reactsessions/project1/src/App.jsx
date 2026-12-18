@@ -6,11 +6,12 @@ import Menubar from './components/Menubar'
 import ShowProducts from './components/ShowProducts'
 import Calculator from './components/Calculator'
 import Calculator1 from './components/Calculator1'
+import Calculator2 from './components/Calculator2'
 
 const App = () => {
   return (
     <>
-    <Calculator1/>
+    <ShowProducts/>
     </>
   )
 }
