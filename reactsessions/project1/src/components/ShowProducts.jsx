@@ -3,6 +3,7 @@ import React, { useState } from 'react'
 import prod from '../data/products.js'
 import './ShowProducts.css'
 import Filterbar from './Filterbar.jsx'
+import Searchbar from './Searchbar.jsx'
 
 const ShowProducts = () => {
 
@@ -35,11 +36,22 @@ const ShowProducts = () => {
     {
         setProducts(buproducts)
     }
+    }
 
+    function searchByTitle(event)
+    {
+        let searchText=event.target.value.toLowerCase();
+        console.log(searchText)
+        const searchedProductsByTitle=buproducts.filter(
+            (prod)=>prod.title.toLowerCase().includes(searchText) || prod.description.toLowerCase().includes(searchText)
+        )
+
+        setProducts(searchedProductsByTitle)
     }
     return (
     <>
         <Filterbar menus={allCategories} handleClick={filterByCategory}/>
+        <Searchbar handleOnChange={searchByTitle}/>
         <div className="products-page">
 
             <div className="products-header">
