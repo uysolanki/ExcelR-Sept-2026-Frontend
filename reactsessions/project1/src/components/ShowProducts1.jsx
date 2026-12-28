@@ -18,7 +18,7 @@ const ShowProducts1 = () => {
                               //filled array
 
     async function loadData()
-  {
+    {
     try
     {
     // const apiproducts=await axios.get("https://fakestoreapi.com/products")

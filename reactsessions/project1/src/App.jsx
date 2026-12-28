@@ -8,11 +8,21 @@ import Calculator from './components/Calculator'
 import Calculator1 from './components/Calculator1'
 import Calculator2 from './components/Calculator2'
 import ShowProducts1 from './components/ShowProducts1'
-
+import {BrowserRouter as Router,Routes,Route} from 'react-router-dom'
+import LandingPage from './components/LandingPage'
 const App = () => {
   return (
     <>
-    <ShowProducts1/>
+      <Router>
+            <Menubar/>
+            <Routes>
+              <Route path="/" element={<LandingPage />} />
+              <Route path="/counter" element={<Counter />} />
+              <Route path="/calci" element={<Calculator2 />} />
+              <Route path="/shop" element={<ShowProducts1 />} />
+            </Routes>
+
+      </Router>
     </>
   )
 }

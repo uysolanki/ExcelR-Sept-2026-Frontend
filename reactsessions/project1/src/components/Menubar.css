@@ -1,0 +1,15 @@
+ol{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    background-color:yellow;
+    margin: 10px;
+}
+
+ol li{
+    cursor: pointer;
+}
+
+ol li:hover{
+    background-color: red;
+}
