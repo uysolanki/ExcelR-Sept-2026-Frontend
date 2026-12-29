@@ -1,7 +1,15 @@
-import React from 'react'
+import React, { useContext } from 'react'
 import './Menubar.css'
 import { Link } from 'react-router-dom'
+import ProductContext from '../contexts/ProductContext'
 const Menubar = () => {
+
+  const {products}= useContext(ProductContext)
+
+  products.map(
+    (p)=>console.log(`I like ${p.title}`)
+  )
+
   return (
     <>
         <ol>

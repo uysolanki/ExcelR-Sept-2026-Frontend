@@ -10,6 +10,7 @@ import Calculator2 from './components/Calculator2'
 import ShowProducts1 from './components/ShowProducts1'
 import {BrowserRouter as Router,Routes,Route} from 'react-router-dom'
 import LandingPage from './components/LandingPage'
+import ShowProducts2 from './components/ShowProducts2'
 const App = () => {
   return (
     <>
@@ -19,7 +20,7 @@ const App = () => {
               <Route path="/" element={<LandingPage />} />
               <Route path="/counter" element={<Counter />} />
               <Route path="/calci" element={<Calculator2 />} />
-              <Route path="/shop" element={<ShowProducts1 />} />
+              <Route path="/shop" element={<ShowProducts2 />} />
             </Routes>
 
       </Router>
