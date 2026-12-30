@@ -5,6 +5,7 @@ import Filterbar from './Filterbar.jsx'
 import Searchbar from './Searchbar.jsx'
 import axios from 'axios'
 import ProductContext from '../contexts/ProductContext.js'
+import { Link } from 'react-router-dom'
 
 const ShowProducts2 = () => {
 
@@ -67,7 +68,7 @@ const ShowProducts2 = () => {
                 {products.map((product) => (
 
                     <div className="card product-card" key={product.id}>
-
+                       <Link to={`/single/${product.id}`}>     
                         <div className="product-image">
                             <img
                                 src={product.image}
@@ -75,6 +76,7 @@ const ShowProducts2 = () => {
                                 alt={product.title}
                             />
                         </div>
+                        </Link>
 
                         <div className="card-body">
 
